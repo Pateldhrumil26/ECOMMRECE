@@ -1,0 +1,92 @@
+.category-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+/* =========================
+   Form Fields
+========================= */
+.category-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+/* Inputs & Select */
+.category-form select,
+.category-form input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #dbeafe;
+  background: #f8fafc;
+  transition: all 0.25s ease;
+}
+
+.category-form select:focus,
+.category-form input:focus {
+  background: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+  outline: none;
+}
+
+/* =========================
+   Submit Button
+========================= */
+.add-btn {
+  margin-top: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+/* =========================
+   Mobile Friendly
+========================= */
+@media (max-width: 600px) {
+  .category-card {
+    margin: 20px;
+    padding: 26px 20px;
+  }
+
+  .category-title {
+    font-size: 21px;
+  }
+
+  .add-btn {
+    font-size: 15px;
+  }
+}
+/* =========================
+   DARK THEME
+========================= */
+
+/* INPUT + SELECT */
+
+[data-theme="dark"] .category-form input,
+[data-theme="dark"] .category-form select {
+  background: #0f172a;
+  border: 1px solid #334155;
+  color: #f1f5f9;
+}
+
+
+
+

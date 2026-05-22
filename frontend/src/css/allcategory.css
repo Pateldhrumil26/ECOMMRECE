@@ -1,0 +1,154 @@
+/* ===============================
+   CARD CONTAINER
+================================ */
+
+.category-card {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   TITLE
+================================ */
+
+.category-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f2937;
+  text-align: center;
+}
+
+/* ===============================
+   TABLE
+================================ */
+
+.category-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.category-table thead {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #ffffff;
+}
+
+.category-table th,
+.category-table td {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.category-table th {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.category-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.2s ease;
+}
+
+.category-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.category-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.delete-btn,
+.edit-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Delete */
+.delete-btn {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.delete-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(239, 68, 68, 0.35);
+}
+
+/* Edit */
+.edit-btn {
+  background: #10b981;
+  color: #ffffff;
+}
+
+.edit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(16, 185, 129, 0.35);
+}
+
+/* ===============================
+   NO DATA
+================================ */
+
+.no-data {
+  padding: 20px;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .category-card {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .category-table th,
+  .category-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-title {
+    font-size: 20px;
+  }
+
+  /* Stack buttons vertically on very small screens */
+  .delete-btn,
+  .edit-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+/* =========================
+   DARK THEME SUPPORT
+========================= */
+[data-theme="dark"] .category-card {
+  background: var(--card, #1e293b);
+  color: var(--text, #f1f5f9);
+}
+
+[data-theme="dark"] .category-table tbody tr {
+  background: #1e293b;
+  color: #f1f5f9;
+}

@@ -1,0 +1,170 @@
+/* PAGE */
+
+.orders-page {
+  padding: 20px;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.page-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+/* TABLE */
+
+.orders-table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.orders-table th {
+  background: #111827;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.orders-table tr:hover td {
+  background: #f3f4f6;
+}
+
+/* USER */
+
+.user-info {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ITEMS */
+
+.items-list {
+  padding-left: 15px;
+  margin: 0;
+}
+
+.items-list li {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* PRICE */
+
+.price {
+  font-weight: 600;
+  color: #059669;
+}
+
+/* STATUS */
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status.paid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status.shipped {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.status.delivered {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+/* EMPTY */
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .page-title {
+    font-size: 18px;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+}
+
+/* =========================
+   DARK THEME
+========================= */
+
+[data-theme="dark"] .orders-page {
+  background: var(--bg);
+}
+
+[data-theme="dark"] .page-title {
+  color: var(--text);
+}
+
+[data-theme="dark"] .orders-table {
+  background: var(--card);
+}
+
+[data-theme="dark"] .orders-table th {
+  background: #020617;
+  color: #f1f5f9;
+  border-bottom: 1px solid #334155;
+}
+
+[data-theme="dark"] .orders-table td {
+  background: var(--card);
+  color: #f1f5f9;
+  border-bottom: 1px solid #334155;
+}
+
+[data-theme="dark"] .orders-table tr:hover td {
+  background: #334155;
+}
+
+[data-theme="dark"] .user-info {
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .user-info small {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .items-list li {
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .price {
+  color: #22c55e;
+}
+
+[data-theme="dark"] .no-data {
+  color: #94a3b8;
+}

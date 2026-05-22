@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap');
+
+@import "tailwindcss";
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+body{
+  overflow-x: hidden;
+  background: #ffffff;
+}
+
+/* =========================
+   CUSTOM FONT
+========================= */
+
+.prata-regular{
+  font-family: "Prata", serif;
+}
+
+/* =========================
+   ACTIVE NAVBAR
+========================= */
+
+a.active hr{
+  display: block;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+/* =========================
+   THEME CSS VARIABLES
+========================= */
+
+body[data-theme="light"] {
+  --bg: #f4f6fb;
+  --bg-secondary: #ffffff;
+  --text: #111827;
+  --text-secondary: #6b7280;
+  --card: #ffffff;
+  --card-border: #e5e7eb;
+  --input-bg: #f9fafb;
+  --input-border: #d1d5db;
+  --sidebar-bg: #0f172a;
+  --sidebar-text: #ffffff;
+  --toggle-bg: #ffffff;
+  --toggle-text: #111827;
+  --toggle-border: #d1d5db;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+body[data-theme="dark"] {
+  --bg: #0f172a;
+  --bg-secondary: #1e293b;
+  --text: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --card: #1e293b;
+  --card-border: #334155;
+  --input-bg: #0f172a;
+  --input-border: #334155;
+  --sidebar-bg: #020617;
+  --sidebar-text: #e2e8f0;
+  --toggle-bg: #1e293b;
+  --toggle-text: #f1f5f9;
+  --toggle-border: #334155;
+  --shadow: rgba(0, 0, 0, 0.4);
+}

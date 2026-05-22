@@ -1,0 +1,224 @@
+/* =========================
+   CART PAGE
+========================= */
+.cart-page {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cart-page h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* =========================
+   CART TABLE
+========================= */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.cart-table tr:hover {
+  background-color: #fafafa;
+}
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+.cart-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* =========================
+   QUANTITY INPUT
+========================= */
+.cart-table input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* =========================
+   REMOVE BUTTON
+========================= */
+.remove-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.remove-btn:hover {
+  background-color: #e60000;
+}
+
+/* =========================
+   TOTAL & PLACE ORDER
+========================= */
+.cart-total {
+  text-align: right;
+  margin-top: 15px;
+  font-size: 22px;
+  color: #333;
+}
+
+.place-order-btn {
+  display: block;
+  margin-left: auto;
+  margin-top: 15px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.place-order-btn:hover {
+  background-color: #388e3c;
+}
+
+/* =========================
+   MODAL OVERLAY
+========================= */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* =========================
+   MODAL BOX
+========================= */
+.modal-box {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 8px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-box h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* =========================
+   SUMMARY ROW
+========================= */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* =========================
+   SUMMARY ACTIONS
+========================= */
+.summary-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.summary-actions button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.summary-actions button:first-child {
+  background-color: #4caf50;
+  color: white;
+}
+
+.summary-actions button:last-child {
+  background-color: #ccc;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .cart-table th:nth-child(1),
+  .cart-table td:nth-child(1) {
+    display: none; /* hide image on small screens */
+  }
+
+  .cart-page {
+    padding: 15px;
+  }
+
+  .cart-total {
+    font-size: 18px;
+  }
+}
+.cart-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cart-table {
+  width: 100%;
+  min-width: 600px; /* prevents breaking */
+  border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 12px;
+  text-align: center;
+}

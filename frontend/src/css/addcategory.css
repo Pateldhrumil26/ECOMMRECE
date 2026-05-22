@@ -1,0 +1,90 @@
+/* ===============================
+   CATEGORY CARD
+================================ */
+
+.category-card {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   TITLE
+================================ */
+
+.category-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1f2937;
+}
+
+/* ===============================
+   BUTTON
+================================ */
+
+.add-btn {
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: 10px;
+  /* color: #ffffff; */
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(102, 126, 234, 0.4);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .category-card {
+    margin: 20px;
+    padding: 22px;
+  }
+
+  .category-form {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-title {
+    font-size: 20px;
+  }
+
+  .category-form input {
+    font-size: 13px;
+  }
+}
+
+
+
+/* DARK INPUT FIX */
+
+[data-theme="dark"] .category-form input,
+[data-theme="dark"] .category-form input:focus,
+[data-theme="dark"] .category-form input:active {
+  background: #0f172a !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #334155;
+}
+
+/* PLACEHOLDER */
+
+[data-theme="dark"] .category-form input::placeholder {
+  color: #94a3b8;
+}
